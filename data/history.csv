@@ -1,0 +1,2 @@
+date,domains,https_answering,dmarc_any,dmarc_reject,spf,https,hsts,csp,tls13,security_txt
+2026-12-09,1000,650,73.0,43.8,75.7,65.0,62.6,46.8,82.6,30.0
