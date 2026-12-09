@@ -1,0 +1,37 @@
+name: Daily measurement
+
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install dnspython==2.8.0
+      - run: python -m unittest discover -s tests
+      - name: Build the panel if missing
+        run: test -s data/panel.txt || python scripts/panel.py
+      - name: Measure (aggregates only)
+        run: python scripts/measure.py --panel data/panel.txt
+      - run: python scripts/render.py
+      - name: Commit
+        run: |
+          git config user.name AttackScout
+          git config user.email attackscout.official@gmail.com
+          git add data/panel.txt data/history.csv data/latest.json chart.svg README.md
+          git diff --cached --quiet || git commit -m "Daily measurement $(date -u +%F)"
+          git push
