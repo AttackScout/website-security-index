@@ -1,6 +1,9 @@
 # Website Security Index
 
 [![Daily measurement](https://github.com/AttackScout/website-security-index/actions/workflows/daily.yml/badge.svg)](https://github.com/AttackScout/website-security-index/actions/workflows/daily.yml)
+[![Domain grade by AttackScout](https://attackscout.com/api/v1/grade/attackscout.com.svg)](https://attackscout.com/d/attackscout.com?src=badge&utm_source=github-readme&utm_medium=readme&utm_campaign=website-security-index)
+
+**See also:** [Pathly](https://pathlyhq.com/?utm_source=github-readme&utm_medium=readme&utm_campaign=website-security-index), checkout and user-journey monitoring for online shops.
 
 How many of the 1,000 most popular domains use the basic protections anyone can check from the outside: DMARC `p=reject`, HSTS, Content-Security-Policy, TLS 1.3 and `security.txt`. Measured every day, published as aggregates only.
 
