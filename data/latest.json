@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "domains": 1000,
-  "https_answering": 650,
+  "https_answering": 648,
   "dmarc_any": 73.0,
   "dmarc_reject": 43.8,
-  "spf": 76.1,
-  "https": 65.0,
-  "hsts": 63.1,
-  "csp": 46.6,
+  "spf": 75.8,
+  "https": 64.8,
+  "hsts": 62.8,
+  "csp": 46.8,
   "tls13": 82.6,
-  "security_txt": 30.2
+  "security_txt": 29.9
 }
