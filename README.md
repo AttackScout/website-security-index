@@ -13,14 +13,14 @@ How many of the 1,000 most popular domains use the basic protections anyone can 
 |---|---|
 | DMARC record published | 73.0% |
 | DMARC policy p=reject | 43.8% |
-| SPF record published | 75.8% |
-| Home page answers over HTTPS | 64.8% |
-| HSTS header (of HTTPS sites) | 62.8% |
-| Content-Security-Policy (of HTTPS sites) | 46.8% |
-| TLS 1.3 negotiated (of HTTPS sites) | 82.6% |
-| security.txt served (of HTTPS sites) | 29.9% |
+| SPF record published | 75.9% |
+| Home page answers over HTTPS | 65.4% |
+| HSTS header (of HTTPS sites) | 63.1% |
+| Content-Security-Policy (of HTTPS sites) | 46.2% |
+| TLS 1.3 negotiated (of HTTPS sites) | 82.7% |
+| security.txt served (of HTTPS sites) | 30.0% |
 
-Last run: 2026-12-11, 1000 domains, 648 answering over HTTPS.
+Last run: 2026-12-12, 1000 domains, 654 answering over HTTPS.
 <!-- latest:end -->
 
 Full daily series: [`data/history.csv`](data/history.csv). Latest run: [`data/latest.json`](data/latest.json).
